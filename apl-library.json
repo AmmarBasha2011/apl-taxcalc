@@ -1,20 +1,20 @@
 {
-  "name": "taxcalc",
-  "package": "taxcalc",
-  "version": "1.0.0",
-  "title": "مكتبة taxcalc — مكتبة taxcalc للغة APL للغة APL",
-  "description": "مكتبة taxcalc للغة APL. كلمات عربية للغة APL تلف حزمة taxcalc.",
-  "entry": "taxcalc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "taxcalc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "taxcalc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-taxcalc"
+ "name": "taxcalc",
+ "package": "taxcalc",
+ "version": "1.0.0",
+ "title": "مكتبة taxcalc للغة APL",
+ "description": "مكتبة taxcalc للغة APL. كلمات عربية للغة APL تلف حزمة taxcalc.",
+ "entry": "taxcalc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "taxcalc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "taxcalc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-taxcalc"
 }
